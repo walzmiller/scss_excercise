@@ -1,0 +1,109 @@
+/* Exercise 1*/
+
+@mixin button($name, $size, $width, $bgcolor) {
+
+    .btn-#{$name} {
+        font-size: $size;
+        width: $width;
+        background-color: $bgcolor;
+        color: purple;
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin: 5px;
+    }
+
+}
+
+@include button("important",20px,150px,red);
+@include button("happy",20px,150px,orange);
+@include button("dog",20px,150px,yellow);
+
+
+/* Exercise 2*/
+
+$sizes: 100%,110%,120%,130%,140%;
+
+@mixin heading($num){
+
+    h#{$num}{
+        font-size: nth($sizes, $num - 5);
+        color: darkmagenta;
+    }
+
+}
+
+@include heading(6);
+@include heading(7);
+@include heading(8);
+@include heading(9);
+@include heading(10);
+
+
+
+/* Exercise 3 */
+
+$days:
+("Monday", red),
+("Tuesday", orange),
+("Wednesday", yellow),
+("Thursday", green),
+("Friday", blue),
+("Saturday", indigo),
+("Sunday", violet);
+
+
+@each $day in $days{
+
+    .#{nth($day,1)}{
+
+        background-color: nth($day,2);
+        padding:20px;
+        border:2px solid black;
+        margin:10px;
+        box-shadow:3px 3px 6px gray;
+
+    }
+
+}
+
+
+
+/* Exercise 4*/
+
+@for $i from 1 through 10{
+
+    .font#{$i}{
+
+        font-weight: $i * 100;
+
+    }
+
+}
+
+
+
+/* Exercise 5 */
+
+$teams:(
+Purdue: gold,
+Indiana : red,
+Texas: brown,
+Duke: blue
+);
+
+
+@each $team, $color in $teams{
+
+    .#{$team}{
+
+        background-color:$color;
+        color:white;
+        padding:15px;
+        margin:10px;
+        border-radius:10px;
+
+    }
+
+}

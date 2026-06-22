@@ -1,0 +1,193 @@
+/* Exercise 1*/
+.btn-important {
+  font-size: 20px;
+  width: 150px;
+  background-color: red;
+  color: purple;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.btn-happy {
+  font-size: 20px;
+  width: 150px;
+  background-color: orange;
+  color: purple;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.btn-dog {
+  font-size: 20px;
+  width: 150px;
+  background-color: yellow;
+  color: purple;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+/* Exercise 2*/
+h6 {
+  font-size: 100%;
+  color: darkmagenta;
+}
+
+h7 {
+  font-size: 110%;
+  color: darkmagenta;
+}
+
+h8 {
+  font-size: 120%;
+  color: darkmagenta;
+}
+
+h9 {
+  font-size: 130%;
+  color: darkmagenta;
+}
+
+h10 {
+  font-size: 140%;
+  color: darkmagenta;
+}
+
+/* Exercise 3 */
+.Monday {
+  background-color: red;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+  box-shadow: 3px 3px 6px gray;
+}
+
+.Tuesday {
+  background-color: orange;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+  box-shadow: 3px 3px 6px gray;
+}
+
+.Wednesday {
+  background-color: yellow;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+  box-shadow: 3px 3px 6px gray;
+}
+
+.Thursday {
+  background-color: green;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+  box-shadow: 3px 3px 6px gray;
+}
+
+.Friday {
+  background-color: blue;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+  box-shadow: 3px 3px 6px gray;
+}
+
+.Saturday {
+  background-color: indigo;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+  box-shadow: 3px 3px 6px gray;
+}
+
+.Sunday {
+  background-color: violet;
+  padding: 20px;
+  border: 2px solid black;
+  margin: 10px;
+  box-shadow: 3px 3px 6px gray;
+}
+
+/* Exercise 4*/
+.font1 {
+  font-weight: 100;
+}
+
+.font2 {
+  font-weight: 200;
+}
+
+.font3 {
+  font-weight: 300;
+}
+
+.font4 {
+  font-weight: 400;
+}
+
+.font5 {
+  font-weight: 500;
+}
+
+.font6 {
+  font-weight: 600;
+}
+
+.font7 {
+  font-weight: 700;
+}
+
+.font8 {
+  font-weight: 800;
+}
+
+.font9 {
+  font-weight: 900;
+}
+
+.font10 {
+  font-weight: 1000;
+}
+
+/* Exercise 5 */
+.Purdue {
+  background-color: gold;
+  color: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.Indiana {
+  background-color: red;
+  color: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.Texas {
+  background-color: brown;
+  color: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.Duke {
+  background-color: blue;
+  color: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+}/*# sourceMappingURL=styles.css.map */
